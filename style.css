@@ -1,0 +1,108 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+#todo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+#todo-form input,
+#todo-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; /* A BORDER AND PADDING DON'T AFFECT THE WIDTH */
+}
+
+#todo-form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+#todo-form button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+#todo-form button:hover {
+    background-color: #2980b9;
+}
+
+#todo-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 2rem;
+}
+
+#todo-list li {
+    background-color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* 콘텐츠를 상단에 정렬 */
+}
+
+.todo-item {
+    flex-grow: 1;
+}
+
+.todo-title {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.todo-details {
+    display: none; /* 기본적으로 숨김 */
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #555;
+    white-space: pre-wrap; /* 줄바꿈과 공백을 유지 */
+    word-break: break-all;
+}
+
+#todo-list li .delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-left: 1rem; /* 내용과의 간격 */
+}
+
+#todo-list li .delete-btn:hover {
+    background-color: #c0392b;
+}
